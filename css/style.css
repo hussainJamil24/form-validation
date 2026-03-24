@@ -1,0 +1,101 @@
+:root {
+    --dark-color:#19283f;
+    --reed-color:#ff3150;
+    --green-color:#33d1cc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+}
+
+/* main */
+.main {
+    background-color: var(--dark-color);
+    height: 100vh;
+    display: flex;justify-content: center;
+    align-items: center;
+}
+
+/* contact form */
+#contact-form {
+    width: 450px;
+    padding: 3rem 2rem;
+    background-color: #fff;
+    border-radius: 8px;
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.6);
+}
+
+#contact-form h1 {
+    text-align: center;
+    text-transform: capitalize;
+    font-weight: bold;
+    margin-bottom: 20px ;
+    color: var(--green-color);
+}
+
+#contact-form input[type="submit"] {
+    width: 100%;
+    border: none;
+    padding: 12px;
+    background-color: var(--green-color);
+    color: var(--dark-color);
+    cursor: pointer;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+
+/* form cotrol */
+#contact-form .form-control {
+    margin: 20px 0;
+}
+
+#contact-form .form-control label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+#contact-form .form-control input,
+#contact-form .form-control textarea {
+    width: 100%;
+    border:1px solid var(--dark-color) ;
+    padding: 8px;
+    border-radius: 5px;
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+}
+
+#contact-form .form-control input:focus,
+#contact-form .form-control textarea:focus {
+    outline: none;
+    border-color: var(--green-color);
+}
+
+#contact-form .form-control span {
+    visibility: hidden;
+}
+
+/* error */
+#contact-form .form-control.error span {
+    color: var(--reed-color);
+    visibility: visible;
+}
+
+#contact-form .form-control.error input, 
+#contact-form .form-control.error textarea {
+    border-color: var(--reed-color);
+}
